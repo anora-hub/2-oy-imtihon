@@ -1,0 +1,91 @@
+.happy{
+    background-color: #F4F4F4;
+}
+.happy-title{
+    font-size: 23px;
+    font-weight: 700;
+    padding-top: 100px;
+    text-align: center;
+    padding-bottom: 10px;
+}
+.happy-img{
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+.happy-title2{
+    font-size: 48px;
+    font-weight: 400;
+    padding-bottom: 90px;
+    text-align: center;
+}
+.happy-card{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.happy-cards{
+    background-color: #FFFFFF;
+    max-width: 410px;
+    height: 198px;
+    padding: 20px;
+    border-radius: 15px;
+}
+.happy-cards h1{
+    font-size: 24px;
+    font-weight: 600;
+}
+.happy-cards p{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    padding-top: 15px;
+}
+.happy-card{
+    margin-top: 20px;
+}
+.maria{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.maria-img{
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+@media (max-width:1086px) {
+.maria{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+}
+}
+@media (max-width:1086px) {
+    .maria {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media (max-width:1086px) {
+    .happy-cards h1{
+       font-size: 18px;
+    }
+    .happy-cards p{
+        font-size: 13px;
+    }
+}
+@media (max-width:342px) {
+    .happy-card{
+        margin-top: 5px;
+    }
+}
+@media  (max-width:309px) {
+    .happy-cards{
+        height: 250px;
+    }
+}

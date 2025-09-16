@@ -1,0 +1,16 @@
+.navbar{
+    background-color: #BB2339;
+    position: fixed;
+    width: 100%;
+}
+.navbar-card ul{
+    background-color:#BB2339;
+}
+.btnn{
+    border: 2px solid white;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border-radius: 100px;
+}

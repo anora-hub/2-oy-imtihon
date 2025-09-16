@@ -1,0 +1,73 @@
+.Dishes-cards{
+    background-color:#FFFFFF;
+    max-width: 310px;
+    height: 396px;
+    padding: 20px;
+}
+.Dishes{
+    background-color: #F8F8F8;
+}
+.dishes-img{
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+}
+.dishes-img2 {
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+    padding-bottom: 25px;
+    
+}
+.dishes-title{
+    text-align: center;
+    font-size: 18px;
+    padding-bottom: 25px;
+    font-weight: 600;
+}
+.dishes-title2 {
+    text-align: center;
+    font-size: 24px;
+    color: #BB2339;
+    font-weight: 700;
+}
+.dishes-h1{
+    padding-top: 60px;
+    padding-bottom: 40px;
+    font-size: 48px;
+    font-weight: 500;
+    color: #BB2339;
+}
+.Dishes-card{
+    display: grid;
+    grid-template-columns:auto auto auto auto;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 100px;
+}
+.dishes-contact{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+@media (max-width:1265px) {
+    .Dishes-card{
+        grid-template-columns: auto auto auto;
+            gap: 20px;
+    }
+}
+@media (max-width:776px) {
+    .Dishes-card {
+        grid-template-columns: auto auto;
+        gap: 20px;
+    }
+}
+@media (max-width:574px) {
+    .Dishes-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}

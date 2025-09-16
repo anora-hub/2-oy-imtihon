@@ -1,0 +1,154 @@
+.news-title {
+    font-size: 23px;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 110px;
+}
+
+.news-img {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    padding-top: 10px;
+}
+
+.news-title1 {
+    font-size: 48px;
+    font-weight: 500;
+    padding-top: 20px;
+    padding-bottom: 50px;
+    text-align: center;
+    color: #BB2339;
+}
+
+.news-card {
+    max-width: 410px;
+    height: 584px;
+    border: 1px solid #AAAAAA;
+    border-radius: 15px;
+}
+
+.news-card h1 {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 35px;
+    padding-top: 20px;
+    padding-left: 30px;
+}
+
+.news-card p {
+    color: #AAAAAA;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 24px;
+    padding-left: 30px;
+    padding-top: 15px;
+}
+
+.new {
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    gap: 200px;
+    padding-top: 15px;
+}
+
+.newi {
+    font-size: 16px;
+    font-weight: 700;
+    color: #BB2339;
+}
+
+.newu {
+    color: #AAAAAA;
+}
+
+.news-cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+.our-btn3{
+    border: 2px solid #BB2339;
+        padding: 10px;
+        padding-left: 40px;
+        padding-right: 40px;
+        border-radius: 175px;
+        color: black;
+        margin-top: 30px;
+        margin-right: auto;
+        margin-left: auto;
+        display: block;
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 90px;
+}
+.vedio{
+   background-image: url("/images/Video\ \(2\).png");
+   height:750px;
+   background-position: center;
+   background-size: cover;
+   background-repeat: no-repeat;
+}
+.vid{
+    font-size: 22px;
+    font-weight: 500;
+    padding-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:1256px) {
+    .news-cards {
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 30px;
+    }
+}
+
+@media (max-width:796px) {
+    .news-cards {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+@media (max-width:400px) {
+.news-card{
+    height: 620px; ;
+}
+}

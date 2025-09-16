@@ -1,0 +1,254 @@
+.our-title {
+    padding-top: 60px;
+    padding-bottom: 40px;
+    font-size: 48px;
+    color: #BB2339;
+    font-weight: 500;
+}
+
+.our-btn {
+    border: 2px solid #BB2339;
+    padding: 7px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 175px;
+    color: white;
+    margin-top: 30px;
+    background-color: #BB2339;
+}
+.our-bt {
+    border: 2px solid white;
+    padding: 7px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 175px;
+    color: black;
+    margin-top: 30px;
+    background-color: white;
+}
+.our-bt1 {
+    border: 2px solid wheat;
+    padding: 7px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 175px;
+    color: white;
+    margin-top: 30px;
+}
+
+.our-btn1 {
+    border: 2px solid #BB2339;
+    padding: 7px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 175px;
+    color: black;
+    margin-top: 30px;
+}
+.bord-title{
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 54px;
+    color: white;
+    padding-bottom: 30px;
+}
+
+.our-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@media (max-width:1189px) {
+    .our-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.pack-card {
+    border: 1px solid black;
+    max-width: 310px;
+    height: 366px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.pack-card img {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.pack-card h2 {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    padding-top: 10px;
+}
+
+.pack-card h1 {
+    font-size: 24px;
+    font-weight: 700px;
+    text-align: center;
+    color: #BB2339;
+    padding-top: 30px;
+}
+
+.pack-cards {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 20px;
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 80px;
+}
+
+@media (max-width:1245px) {
+    .pack-cards {
+        grid-template-columns: auto auto auto;
+    }
+}
+
+@media (max-width:935px) {
+    .pack-cards {
+        grid-template-columns: auto auto;
+    }
+}
+
+@media (max-width:619px) {
+    .pack-cards {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.to {
+    background-color: #BB2339;
+    margin-top: 90px;
+    padding-top: 30px;
+    padding-bottom: 60px;
+    border-radius: 20px;
+    z-index: 874488px;
+    box-shadow: 10px 10px 10px 10px 20px black;
+    position: relative;
+    box-shadow: 0 0 10px 2px rgba(0,0,0,0.3);
+}
+
+.to h2 {
+    text-align: center;
+    font-size: 23px;
+    font-weight: 700;
+    color: white;
+}
+
+.to h1 {
+    text-align: center;
+    font-size: 48px;
+    font-weight: 500;
+    color: white;
+}
+
+.to p {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+    padding-top: 30px;
+}
+
+.to-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.to-card input {
+    width: 300px;
+    height: 52px;
+    border-radius: 30px;
+    background-color: #BB2339;
+    border: 1px solid #AAAAAA;
+    color: white;
+}
+
+.to-card button {
+    width: 144px;
+    height: 52px;
+    background-color: #BB2339;
+    color: white;
+    font-weight: 700;
+    border-radius: 100px;
+    border: 1px solid white;
+}
+
+@media (max-width:452px) {
+    .to-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media (max-width:1272px) {
+    .to{
+        width:1000px;
+    }
+}
+@media (max-width:1057px) {
+    .to{
+        width: 800px;
+    }
+}
+@media (max-width:850px) {
+    .to {
+        width: 500px;
+    }
+    .to h2{
+        font-size:20px ;
+    }
+    .to h1{
+        font-size:25px ;
+    }
+    .to input{
+        width: 170px;
+    }
+}
+@media (max-width:560px) {
+    .to {
+        width: 350px;
+    }
+}
+@media (max-width:453px) {
+    .to button {
+        width: 170px;
+    }
+}
+@media (max-width:382px) {
+    .to{
+        width: 250px;
+    }
+}
