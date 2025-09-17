@@ -77,10 +77,12 @@
 
 .rasm {
     max-width: 250px;
+    
 }
 
 .rasm1 {
     max-height: 330px;
+    z-index: 1;
 }
 
 
